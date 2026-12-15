@@ -1,0 +1,1966 @@
+[
+  {
+    "id": "8C789C09",
+    "name": "Aether Ashwing",
+    "page": "https://cards.fabtcg.com/card/aether-ashwing/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/DRO003.webp",
+    "source_file": "8C789C09.webp",
+    "source_sha256": "8afdbe56f3fe0987e69cff791b3b8703528bd98ccad42bb6b7d9433d238c45b0",
+    "artists": [
+      "Athiwut B."
+    ],
+    "printing": "DRO003",
+    "crop_box": [
+      55,
+      107,
+      491,
+      438
+    ],
+    "size": 35262,
+    "artwork_sha256": "94fefafa7c5bd8704dcfc729428334e893be71a908638f7dc12176e73fb48110"
+  },
+  {
+    "id": "8C789C09",
+    "name": "Aether Ashwing",
+    "page": "https://fabrary.net/cards/aether-ashwing",
+    "origin": "fabrary",
+    "image": "https://content.fabrary.net/cards/UPR042-MV.webp",
+    "source_file": "UPR042-MV.webp",
+    "source_sha256": "66aef4d6eefca426b72272a915b767cdf5d632e3a5e018af143194863ffabd2e",
+    "artists": [
+      "Athiwut B."
+    ],
+    "printing": "UPR042",
+    "language": "en",
+    "variant": 1,
+    "crop_box": [
+      52,
+      110,
+      494,
+      428
+    ],
+    "size": 39597,
+    "artwork_sha256": "595bbe3b51d8c818cfa87a0416bc738b84dd2f92df0fae30866a13d68c45cd45"
+  },
+  {
+    "id": "D310FAD0",
+    "name": "Agility",
+    "page": "https://cards.fabtcg.com/card/agility/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/AKO027.webp",
+    "source_file": "D310FAD0.webp",
+    "source_sha256": "75c3cbf041b484e2f4d6e65cc93296397d500001a5a9722b20e29e0f80223f02",
+    "artists": [
+      "Tomasz Jedruszek"
+    ],
+    "printing": "AKO027",
+    "crop_box": [
+      55,
+      107,
+      491,
+      439
+    ],
+    "size": 45996,
+    "artwork_sha256": "3e62ba03fc564d5d80d871927326fd3c17544e9ba187d6a90d2968390893a61f"
+  },
+  {
+    "id": "28FAE7DB",
+    "name": "Ash",
+    "page": "https://cards.fabtcg.com/card/ash/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/DRO002.webp",
+    "source_file": "28FAE7DB.webp",
+    "source_sha256": "531890f724612a6d839ad5945e651f74fb0a342976b081b2aa3025a09b75d17d",
+    "artists": [
+      "Surya Prasteya"
+    ],
+    "printing": "DRO002",
+    "crop_box": [
+      55,
+      107,
+      491,
+      438
+    ],
+    "size": 17816,
+    "artwork_sha256": "97b9cc251a654abd0fd204425ca119393a4a12a86fa2a661aef34c0935bb40b3"
+  },
+  {
+    "id": "959DB0AC",
+    "name": "Autumn's Curse",
+    "page": "https://blog.judge.fabtcg.com/blog/2026/11/05/world-championship-2026-updates/",
+    "origin": "publisher",
+    "source_file": "autumns-curse.png",
+    "source_sha256": "c1c7fc5824257e06bbbee7a2ed6c7837529e807381843fa65355c7ba312cf1cf",
+    "artists": [
+      "soyameii"
+    ],
+    "printing": "JDG100",
+    "language": "en",
+    "crop_box": [
+      38,
+      99,
+      507,
+      580
+    ],
+    "size": 41691,
+    "artwork_sha256": "4805fefcb45391013778be15e7e40c0a80d71617454e955de89f58a462f13680",
+    "image": "https://blog.judge.fabtcg.com/wp-content/uploads/2026/11/OBK-JDG100.png"
+  },
+  {
+    "id": "EADDB7F9",
+    "name": "Bait",
+    "page": "https://cards.fabtcg.com/card/bait/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SUP259.webp",
+    "source_file": "EADDB7F9.webp",
+    "source_sha256": "8c2d319249b76c4c163e3faaccd71b6f7fca1f555c90e81d639f3fd0e5adbb74",
+    "artists": [
+      "Orson CaptainSass"
+    ],
+    "printing": "SUP259",
+    "crop_box": [
+      55,
+      107,
+      491,
+      439
+    ],
+    "size": 44480,
+    "artwork_sha256": "251b057e1402b5f7b3f3bde2d651ab5adc5633147faa72d6527506f3fa7cf2c0"
+  },
+  {
+    "id": "9ACD95A4",
+    "name": "Blade Dance",
+    "page": "https://cards.fabtcg.com/card/blade-dance/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MPW134-MV.webp",
+    "source_file": "9ACD95A4.webp",
+    "source_sha256": "9dbe0a5a89e74f3609be9e06d14c4a86c82538165e2e7f68c2b554094bfcb654",
+    "artists": [
+      "Sariya Asavametha"
+    ],
+    "printing": "MPW134",
+    "crop_box": [
+      44,
+      111,
+      502,
+      534
+    ],
+    "size": 38182,
+    "artwork_sha256": "51cbf7779b9a845a14f29203fa57b990a51821f9fe25f971c0d61f691d459d99"
+  },
+  {
+    "id": "9EE7340D",
+    "name": "Blasmophet, the Insatiable Hunger",
+    "page": "https://fabrary.net/cards/blasmophet-the-insatiable-hunger",
+    "origin": "attachment",
+    "source_file": "9EE7340D-source.png",
+    "source_sha256": "0a3fb12a023291bdc4f133821215a6a6dde3cac19cc1796a0abbd1740913bdad",
+    "artists": [
+      "Lius Lasahido"
+    ],
+    "printing": "IAR221",
+    "language": "en",
+    "crop_box": [
+      54,
+      106,
+      564,
+      529
+    ],
+    "size": 44827,
+    "artwork_sha256": "9ac22b17c4c928d140f7bac81b52b298ba99952ea5995c6377129b4c62535cad"
+  },
+  {
+    "id": "D8F06CD7",
+    "name": "Blasmophet, the Soul Harvester",
+    "page": "https://cards.fabtcg.com/card/blasmophet-the-soul-harvester/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MON219.webp",
+    "source_file": "D8F06CD7.webp",
+    "source_sha256": "0fa260eac9e28c3da6406c136f62c275adb8a20e1e1877cba22140c55b148c6f",
+    "artists": [
+      "Wisnu Tan"
+    ],
+    "printing": "MON219",
+    "crop_box": [
+      55,
+      107,
+      491,
+      438
+    ],
+    "size": 34904,
+    "artwork_sha256": "b469f0cf5fba8264928f690244146e449dd7ce726a53583ae7bc97b118754d7b"
+  },
+  {
+    "id": "584B7B24",
+    "name": "Bloodrot Pox",
+    "page": "https://cards.fabtcg.com/card/bloodrot-pox/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/AAC030.webp",
+    "source_file": "584B7B24.webp",
+    "source_sha256": "b7d5eda7d9716e55999cbb2920842eb5f497632490fe57a8971f79342e7f117b",
+    "artists": [
+      "Carlos Cruchaga"
+    ],
+    "printing": "AAC030",
+    "crop_box": [
+      55,
+      107,
+      491,
+      439
+    ],
+    "size": 47766,
+    "artwork_sha256": "25be1d61cf046bf7a25b4f35c56988b00938ce57e51e183b845f9f3ecaedb572"
+  },
+  {
+    "id": "584B7B24",
+    "name": "Bloodrot Pox",
+    "page": "https://fabrary.net/cards/bloodrot-pox",
+    "origin": "fabrary",
+    "image": "https://content.fabrary.net/cards/SLV034.webp",
+    "source_file": "SLV034.webp",
+    "source_sha256": "a45d35480f8af7c8685ac0bedb8f04f03d5cbd8887c2db36abcb3621592f95d0",
+    "artists": [
+      "Carlos Cruchaga"
+    ],
+    "printing": "SLV034",
+    "language": "en",
+    "variant": 1,
+    "crop_box": [
+      57,
+      122,
+      543,
+      471
+    ],
+    "size": 51509,
+    "artwork_sha256": "9bec5456069bc71b375a3393ff3a63a10dfe3215829d12c94f353d844335ed6d"
+  },
+  {
+    "id": "7D031B80",
+    "name": "Cintari Sellsword",
+    "page": "https://cards.fabtcg.com/card/cintari-sellsword/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/HVY134.webp",
+    "source_file": "7D031B80.webp",
+    "source_sha256": "5d1f3bddddf08ff4d4d594f2e4b1f6c84edad0d94ae011e5fd89bc7111b1596d",
+    "artists": [
+      "Sebastian Szmyd"
+    ],
+    "printing": "HVY134",
+    "crop_box": [
+      55,
+      107,
+      491,
+      438
+    ],
+    "size": 36737,
+    "artwork_sha256": "adedcde487a086a7e14f44c2af330a0927078bae2b9fec8cc347e4fe3fd2c091"
+  },
+  {
+    "id": "480EC88B",
+    "name": "Confidence",
+    "page": "https://cards.fabtcg.com/card/confidence/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/APS031.webp",
+    "source_file": "480EC88B.webp",
+    "source_sha256": "a91484af7402d1b3d67c2c29460e3ceda2233b974257dcc135392eff4a2f34dc",
+    "artists": [
+      "Sebastian Giacobino"
+    ],
+    "printing": "APS031",
+    "crop_box": [
+      55,
+      107,
+      491,
+      439
+    ],
+    "size": 46839,
+    "artwork_sha256": "93b6b47378151ed28c527d55eb954b9133a6d9f4d1d2da411658f2515e550f80"
+  },
+  {
+    "id": "480EC88B",
+    "name": "Confidence",
+    "page": "https://fabrary.net/cards/confidence",
+    "origin": "fabrary",
+    "image": "https://content.fabrary.net/cards/FAB488-MV.webp",
+    "source_file": "FAB488-MV.webp",
+    "source_sha256": "be0bf15ca1d63ffaa6b7b346de71c862fbf2e2f1db8a53539872a3cef9b6e4cb",
+    "artists": [
+      "Tommy Suhartono"
+    ],
+    "printing": "FAB488",
+    "language": "en",
+    "variant": 1,
+    "crop_box": [
+      42,
+      126,
+      558,
+      486
+    ],
+    "size": 44377,
+    "artwork_sha256": "fe20ab5fcb7ed3fa6c0285c03305b3015d21e4d9154f2c93f3a0d0f5625f1756"
+  },
+  {
+    "id": "C21752AA",
+    "name": "Copper",
+    "page": "https://cards.fabtcg.com/card/copper/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/1HP426.webp",
+    "source_file": "C21752AA.webp",
+    "source_sha256": "4b5903b05d2458c2b01e4b050f306ac2fc1b7bbabcdd0a466e7345202a1121b4",
+    "artists": [
+      "Anastasiya Grintsova"
+    ],
+    "printing": "1HP426",
+    "crop_box": [
+      55,
+      107,
+      491,
+      438
+    ],
+    "size": 29454,
+    "artwork_sha256": "44004353105598891729c395e2f0ff4d5463845709586d17432dd80064eb99f6"
+  },
+  {
+    "id": "5635945A",
+    "name": "Corrupted Corpse",
+    "page": "https://fabrary.net/cards/corrupted-corpse",
+    "origin": "attachment",
+    "source_file": "5635945A-source.png",
+    "source_sha256": "50c204c1fe1ca931ade985c77b62522e839130345d64247bdb4fd056ec4a33fb",
+    "artists": [
+      "Carlos Cruchaga"
+    ],
+    "printing": "IAR090",
+    "language": "en",
+    "crop_box": [
+      54,
+      114,
+      546,
+      608
+    ],
+    "size": 50163,
+    "artwork_sha256": "af83ba3dc8e13f2462fd17af5fd518e1857f028fd42eac42b64dd339f527dd20"
+  },
+  {
+    "id": "5635945A",
+    "name": "Corrupted Corpse",
+    "page": "https://fabrary.net/cards/corrupted-corpse",
+    "origin": "attachment",
+    "source_file": "5635945A-01-source.png",
+    "source_sha256": "062546977caa825f67d8183238a2e9e215979794940232f56f08d7a200f628e4",
+    "artists": [
+      "Jefrey Yonathan"
+    ],
+    "printing": "FAB506",
+    "language": "ko",
+    "crop_box": [
+      36,
+      140,
+      564,
+      517
+    ],
+    "size": 43404,
+    "artwork_sha256": "d54a313b31eb6d7798d86058e94a51d2e989eaa67ce66a44e3c12ec7d4d2addf",
+    "variant": 1
+  },
+  {
+    "id": "5635945A",
+    "name": "Corrupted Corpse",
+    "page": "https://fabrary.net/cards/corrupted-corpse",
+    "origin": "attachment",
+    "source_file": "5635945A-02-source.png",
+    "source_sha256": "832590928c38a344d8df4ae4aa1705c83655b7c6ffe4224f9842f92ffb99a8b3",
+    "artists": [
+      "Jefrey Yonathan"
+    ],
+    "printing": "FAB506",
+    "language": "ko",
+    "crop_box": [
+      36,
+      140,
+      564,
+      517
+    ],
+    "size": 42606,
+    "artwork_sha256": "c544147b237f78afb8be3f5919ddd55ad23656faf4333444d36822dc28abb28f",
+    "variant": 2
+  },
+  {
+    "id": "5635945A",
+    "name": "Corrupted Corpse",
+    "page": "https://fabrary.net/cards/corrupted-corpse",
+    "origin": "attachment",
+    "source_file": "5635945A-03-source.png",
+    "source_sha256": "abd54328db89d2a09e0b500b382c68aba28b64862eaba78d969ac11a4a44e62b",
+    "artists": [
+      "Ramza Ardyputra"
+    ],
+    "printing": "FAB506",
+    "language": "ko",
+    "crop_box": [
+      36,
+      140,
+      564,
+      517
+    ],
+    "size": 47254,
+    "artwork_sha256": "0b25ef17fde77d6d501102c0d935123e8eaa66574c95cd75ce89efc097edd501",
+    "variant": 3
+  },
+  {
+    "id": "5635945A",
+    "name": "Corrupted Corpse",
+    "page": "https://fabrary.net/cards/corrupted-corpse",
+    "origin": "attachment",
+    "source_file": "5635945A-04-source.png",
+    "source_sha256": "93a7d53ee6b12da8f15c19b773f2002e512df2eedb2bd6a03f14258c8156ca9d",
+    "artists": [
+      "Sebastian Giacobino"
+    ],
+    "printing": "FAB514",
+    "language": "en",
+    "crop_box": [
+      36,
+      140,
+      564,
+      517
+    ],
+    "size": 44302,
+    "artwork_sha256": "3a55e4943e8ce8548bc443561a7408e0507b9da9b9e9a4f7b1f28a5dde983004",
+    "variant": 4
+  },
+  {
+    "id": "5635945A",
+    "name": "Corrupted Corpse",
+    "page": "https://fabrary.net/cards/corrupted-corpse",
+    "origin": "attachment",
+    "source_file": "5635945A-05-source.png",
+    "source_sha256": "24e5505050eb89719bfc95b78f667449ac87ddef50b6edd72264d0dfec2f3d68",
+    "artists": [
+      "Sebastian Giacobino"
+    ],
+    "printing": "FAB514",
+    "language": "en",
+    "crop_box": [
+      36,
+      140,
+      564,
+      517
+    ],
+    "size": 43711,
+    "artwork_sha256": "27080d73ef6c9bcd7f9811da0ff4a5d099ef145ecf64377023c8730a7651eae6",
+    "variant": 5
+  },
+  {
+    "id": "5635945A",
+    "name": "Corrupted Corpse",
+    "page": "https://fabrary.net/cards/corrupted-corpse",
+    "origin": "attachment",
+    "source_file": "5635945A-06-source.png",
+    "source_sha256": "1248d86426aaa8e17cac4e4d31a6c161e8f151a2cd6169b0120a47b28f1cbdcf",
+    "artists": [
+      "Sebastian Giacobino"
+    ],
+    "printing": "FAB514",
+    "language": "en",
+    "crop_box": [
+      36,
+      140,
+      564,
+      517
+    ],
+    "size": 40814,
+    "artwork_sha256": "337dd98eef87b1126cdd22bc0566ed3119f21fabab56d97543c3d8c9c76c6860",
+    "variant": 6
+  },
+  {
+    "id": "5635945A",
+    "name": "Corrupted Corpse",
+    "page": "https://fabrary.net/cards/corrupted-corpse",
+    "origin": "attachment",
+    "source_file": "5635945A-07-source.png",
+    "source_sha256": "ed9cfeac6be2831ba4a36ff887ff485cf7e8736afb670467ff01ef0385e12222",
+    "artists": [
+      "Sebastian Giacobino"
+    ],
+    "printing": "FAB514",
+    "language": "en",
+    "crop_box": [
+      36,
+      140,
+      564,
+      517
+    ],
+    "size": 39286,
+    "artwork_sha256": "9b6f90d5a71c44ad6f824bcc7c39ec2ebcce334fb59ea679e44b4fcaca5a3897",
+    "variant": 7
+  },
+  {
+    "id": "5635945A",
+    "name": "Corrupted Corpse",
+    "page": "https://fabrary.net/cards/corrupted-corpse",
+    "origin": "attachment",
+    "source_file": "5635945A-08-source.png",
+    "source_sha256": "ea347d13d906a1da4f2c52fe974ba796295716a982333471d32a3819ea230311",
+    "artists": [
+      "Sebastian Giacobino"
+    ],
+    "printing": "FAB514",
+    "language": "en",
+    "crop_box": [
+      36,
+      140,
+      564,
+      517
+    ],
+    "size": 44707,
+    "artwork_sha256": "8e7bafec7ec2ac33258fc85fec4269f301febce16f1e84090563ee46ae62e8a5",
+    "variant": 8
+  },
+  {
+    "id": "5635945A",
+    "name": "Corrupted Corpse",
+    "page": "https://fabrary.net/cards/corrupted-corpse",
+    "origin": "attachment",
+    "source_file": "5635945A-09-source.png",
+    "source_sha256": "53525e615645b4fed0f471375ad8003a694657926933e92060cd6e93b2701ad8",
+    "artists": [
+      "Sebastian Giacobino"
+    ],
+    "printing": "FAB514",
+    "language": "en",
+    "crop_box": [
+      36,
+      140,
+      564,
+      517
+    ],
+    "size": 42120,
+    "artwork_sha256": "f106145b23b8d4ed729f64505246193ede82f299b33102ee179d663222d257a1",
+    "variant": 9
+  },
+  {
+    "id": "5635945A",
+    "name": "Corrupted Corpse",
+    "page": "https://fabrary.net/cards/corrupted-corpse",
+    "origin": "attachment",
+    "source_file": "5635945A-10-source.png",
+    "source_sha256": "163e003b653900d8f412e3392d923ae44703e3e25a113aca1b7649162bdb15f2",
+    "artists": [
+      "Sebastian Giacobino"
+    ],
+    "printing": "FAB514",
+    "language": "en",
+    "crop_box": [
+      36,
+      140,
+      564,
+      517
+    ],
+    "size": 37462,
+    "artwork_sha256": "b826c53787e60dc7fe1a6aaa4b0cd9deec2d24868874a6521fb8ed8cc9e7d3c8",
+    "variant": 10
+  },
+  {
+    "id": "5635945A",
+    "name": "Corrupted Corpse",
+    "page": "https://fabrary.net/cards/corrupted-corpse",
+    "origin": "attachment",
+    "source_file": "5635945A-11-source.png",
+    "source_sha256": "229e05085c0899bbaba9ef40d7832072d3468bc0924bd2187f360d4098e05ddc",
+    "artists": [
+      "Sebastian Giacobino"
+    ],
+    "printing": "FAB514",
+    "language": "en",
+    "crop_box": [
+      36,
+      140,
+      564,
+      517
+    ],
+    "size": 44000,
+    "artwork_sha256": "57f0f9959e752d57f2582cc9f1e14a161d85c06a631ab45497e07c1d5e45699d",
+    "variant": 11
+  },
+  {
+    "id": "5635945A",
+    "name": "Corrupted Corpse",
+    "page": "https://fabrary.net/cards/corrupted-corpse",
+    "origin": "attachment",
+    "source_file": "5635945A-12-source.png",
+    "source_sha256": "5e03692ae8bca07a565eb02a735c7ea9a8875e6801418f17f3befc603933fac7",
+    "artists": [
+      "Sebastian Giacobino"
+    ],
+    "printing": "FAB514",
+    "language": "en",
+    "crop_box": [
+      36,
+      140,
+      564,
+      517
+    ],
+    "size": 40689,
+    "artwork_sha256": "00940c9565a81ba9d20dc195ff8d01f0d64b81d394d06c35b5673dcdc3767b46",
+    "variant": 12
+  },
+  {
+    "id": "5635945A",
+    "name": "Corrupted Corpse",
+    "page": "https://fabrary.net/cards/corrupted-corpse",
+    "origin": "fabrary",
+    "image": "https://content.fabrary.net/cards/FAB514-MVI.webp",
+    "source_file": "FAB514-MVI.webp",
+    "source_sha256": "a62a7aab93d3bab14450be7b48aa8c422c064f7e86e2315c1c51cfb77d3da766",
+    "artists": [
+      "Sebastian Giacobino"
+    ],
+    "printing": "FAB514",
+    "language": "en",
+    "variant": 13,
+    "crop_box": [
+      42,
+      126,
+      558,
+      486
+    ],
+    "size": 37950,
+    "artwork_sha256": "06120aeb2e7a883962757b30d61c09282129a9d26f589bd5ff7a999e8486c012"
+  },
+  {
+    "id": "BB2138C5",
+    "name": "Courage",
+    "page": "https://cards.fabtcg.com/card/courage/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/ASB027.webp",
+    "source_file": "BB2138C5.webp",
+    "source_sha256": "d609b359eece2d13fe2d7f05c79915b4a17c86c07df750e7c4d19b849d966841",
+    "artists": [
+      "Henrique Lindner"
+    ],
+    "printing": "ASB027",
+    "crop_box": [
+      55,
+      107,
+      491,
+      439
+    ],
+    "size": 37461,
+    "artwork_sha256": "1d0c8dff4de0cba90a705bd12e6e731e42198cd6648c55cc1428ddb6b84c6196"
+  },
+  {
+    "id": "96E79EFD",
+    "name": "Cracked Bauble",
+    "page": "https://fabrary.net/cards/cracked-bauble-yellow",
+    "origin": "publisher",
+    "source_file": "cracked-bauble.webp",
+    "source_sha256": "98b634a421a5c3ad0a12101c79d2f5acbf8d8c165fbc76d5352583bb21a1c844",
+    "artists": [
+      "Sam Yang"
+    ],
+    "printing": "ARC218",
+    "language": "en",
+    "crop_box": [
+      44,
+      103,
+      502,
+      455
+    ],
+    "size": 29810,
+    "artwork_sha256": "96234fc92800287d88870ffeec7ac0ba257160393aa5e1271bc80513bf8f7cb5",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/ARC218.webp"
+  },
+  {
+    "id": "96E79EFD",
+    "name": "Cracked Bauble",
+    "page": "https://fabrary.net/cards/cracked-bauble-yellow",
+    "origin": "fabrary",
+    "image": "https://content.fabrary.net/cards/IAR242.webp",
+    "source_file": "IAR242.webp",
+    "source_sha256": "8d5b5727eebf144502991072cefc1721e9052fe1dfcae1774d98c910fccd7d7f",
+    "artists": [
+      "Sam Yang"
+    ],
+    "printing": "IAR242",
+    "language": "en",
+    "variant": 1,
+    "crop_box": [
+      42,
+      126,
+      558,
+      486
+    ],
+    "size": 37524,
+    "artwork_sha256": "4a59b78bc414478e3b9d7a3c6cb7c67d1a62764a33cab24030536fdcec65b56f"
+  },
+  {
+    "id": "96E79EFD",
+    "name": "Cracked Bauble",
+    "page": "https://fabrary.net/cards/cracked-bauble-yellow",
+    "origin": "fabrary",
+    "image": "https://content.fabrary.net/cards/LGS083-CF.webp",
+    "source_file": "LGS083-CF.webp",
+    "source_sha256": "ad424daf15a0f8d2b8ab79cbfdf8e924711f0bfd46a5406766758ad6b94697ff",
+    "artists": [
+      "Alexandra Malygina"
+    ],
+    "printing": "LGS083",
+    "language": "en",
+    "variant": 2,
+    "crop_box": [
+      57,
+      121,
+      543,
+      470
+    ],
+    "size": 42258,
+    "artwork_sha256": "8ef104ffb7b1c7074df0538518a1c6c0b707b04d4d08343bda2ad8588a95720a"
+  },
+  {
+    "id": "F4115EE4",
+    "name": "Crouching Tiger",
+    "page": "https://fabrary.net/cards/crouching-tiger",
+    "origin": "attachment",
+    "source_file": "F4115EE4-source.png",
+    "source_sha256": "f4d232ec4ddf44f91c6481b34024e9aecd61d7983e67741af178fcfc47d5f20d",
+    "artists": [
+      "Carlos Cruchaga"
+    ],
+    "printing": "DYN065",
+    "language": "en",
+    "crop_box": [
+      48,
+      99,
+      499,
+      580
+    ],
+    "size": 57983,
+    "artwork_sha256": "ca89163370d2f66c9d4d37160b49fbf0e2713472119f5a2370c1f442fd847200"
+  },
+  {
+    "id": "F4115EE4",
+    "name": "Crouching Tiger",
+    "page": "https://fabrary.net/cards/crouching-tiger",
+    "origin": "fabrary",
+    "image": "https://content.fabrary.net/cards/DYN065.webp",
+    "source_file": "DYN065.webp",
+    "source_sha256": "608e1e677383239f617a2394904f8a0f4656ae7568fd2c860b69b9603b20f648",
+    "artists": [
+      "Carlos Cruchaga"
+    ],
+    "printing": "DYN065",
+    "language": "en",
+    "variant": 1,
+    "crop_box": [
+      52,
+      110,
+      494,
+      428
+    ],
+    "size": 46627,
+    "artwork_sha256": "1062c5aa4149ccfdb24838fd7d9f43015d703fa46612dda41cbd79fdc1f69d46"
+  },
+  {
+    "id": "37C150CE",
+    "name": "Diamond",
+    "page": "https://cards.fabtcg.com/card/diamond/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/FAB165-CF.webp",
+    "source_file": "37C150CE.webp",
+    "source_sha256": "35329862a802b0554b32b5a34dd086567b5e861e9c40e4869da3f036235cd5c6",
+    "artists": [
+      "Isuardi Therianto"
+    ],
+    "printing": "FAB165",
+    "crop_box": [
+      55,
+      107,
+      491,
+      438
+    ],
+    "size": 52171,
+    "artwork_sha256": "117986353caebcdb8b01849f548df6e6cef69c16c05dc271aedff67a5e8649b2"
+  },
+  {
+    "id": "F8174AE7",
+    "name": "Eloquence",
+    "page": "https://cards.fabtcg.com/card/eloquence/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/DTD233.webp",
+    "source_file": "F8174AE7.webp",
+    "source_sha256": "e2042101d78b3126d41f1800d6b52491aefe6db331a5a3dab01ca3ee928d9d5f",
+    "artists": [
+      "Othon Nikolaidis"
+    ],
+    "printing": "DTD233",
+    "crop_box": [
+      55,
+      107,
+      491,
+      438
+    ],
+    "size": 47132,
+    "artwork_sha256": "9a86d95853156305e3c9707294f95a27760a2a327ffbc4989e1f56a3133244e0"
+  },
+  {
+    "id": "CA554A6D",
+    "name": "Embodiment of Earth",
+    "page": "https://cards.fabtcg.com/card/embodiment-of-earth/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/AJV028.webp",
+    "source_file": "CA554A6D.webp",
+    "source_sha256": "dfdcc43d6551c57d0d54617f797437a711fb060b9e455009b3c79ca281f9342c",
+    "artists": [
+      "Othon Nikolaidis"
+    ],
+    "printing": "AJV028",
+    "crop_box": [
+      55,
+      107,
+      491,
+      439
+    ],
+    "size": 42647,
+    "artwork_sha256": "23f20bfa7ba26ab0674f93e1c6b10c7d19badd6313573d5b9eb1ceec517d599e"
+  },
+  {
+    "id": "65D5A922",
+    "name": "Embodiment of Lightning",
+    "page": "https://cards.fabtcg.com/card/embodiment-of-lightning/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/AST028.webp",
+    "source_file": "65D5A922.webp",
+    "source_sha256": "3b27e6e9c9b5bacac2a6763fb2473397f2cdec34131f43b9d67c251ee9b34195",
+    "artists": [
+      "Nikolay Moskvin"
+    ],
+    "printing": "AST028",
+    "crop_box": [
+      55,
+      107,
+      491,
+      439
+    ],
+    "size": 35993,
+    "artwork_sha256": "262adcb831c88db64120e8d94ed00af6f480a0892a5756fae431850698434e44"
+  },
+  {
+    "id": "3D3DAF3D",
+    "name": "Exertion",
+    "page": "https://fabrary.net/cards/exertion",
+    "origin": "fabrary",
+    "source_file": "exertion.webp",
+    "source_sha256": "37297f07b7681f2075e7a4421d54d7281744d5279b526aec48f4112f5a6a496c",
+    "artists": [
+      "Narendra B Adi"
+    ],
+    "printing": "FAB534-RF",
+    "language": "en",
+    "crop_box": [
+      36,
+      107,
+      564,
+      637
+    ],
+    "size": 48156,
+    "artwork_sha256": "1c7164331c25fe2c301f817ae818970c905de47ad9be4cfb4585bd07d9b619e0",
+    "image": "https://content.fabrary.net/cards/FAB534-RF.webp"
+  },
+  {
+    "id": "ED6ABB1A",
+    "name": "Fang Strike",
+    "page": "https://fabrary.net/cards/fang-strike",
+    "origin": "fabrary",
+    "source_file": "fang-strike.webp",
+    "source_sha256": "602e6b38309df0a1cbe2ce17e790ff8b9bb71d1115bbf88b0cf114c13076bddc",
+    "artists": [
+      "Edward Chee"
+    ],
+    "printing": "FAB243-CF",
+    "language": "en",
+    "crop_box": [
+      66,
+      113,
+      510,
+      482
+    ],
+    "size": 47767,
+    "artwork_sha256": "b44b0ee35fdfc79011cb58aeec3aec1af5857cb6044f094ff26872ce4842aafb",
+    "image": "https://content.fabrary.net/cards/FAB243-CF.webp"
+  },
+  {
+    "id": "54CD8A39",
+    "name": "Fealty",
+    "page": "https://cards.fabtcg.com/card/fealty/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/CIN028.webp",
+    "source_file": "54CD8A39.webp",
+    "source_sha256": "985b6d93a28ae4746936143076d2c1e7848be966e11ed4dad02d45dbc7719475",
+    "artists": [
+      "Mario Wibisono"
+    ],
+    "printing": "CIN028",
+    "crop_box": [
+      55,
+      107,
+      491,
+      439
+    ],
+    "size": 51945,
+    "artwork_sha256": "7061322c24a390608d53eb68f3ebf9b5850bf115909df3828dfe176a8085394c"
+  },
+  {
+    "id": "64B890F5",
+    "name": "Flurry",
+    "page": "https://cards.fabtcg.com/card/flurry/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/AHA027.webp",
+    "source_file": "64B890F5.webp",
+    "source_sha256": "457b49717dfc1e62218fad2575bd6e46508f54f65ca91372323237b0ffd3aa8b",
+    "artists": [
+      "Faizal Fikri"
+    ],
+    "printing": "AHA027",
+    "crop_box": [
+      55,
+      107,
+      491,
+      439
+    ],
+    "size": 54698,
+    "artwork_sha256": "9e4ea323078ddef7fa95fc4ec7e0e83a29e480191d2ab755d7c311546626c925"
+  },
+  {
+    "id": "8E54CF0A",
+    "name": "Frailty",
+    "page": "https://cards.fabtcg.com/card/frailty/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/AAZ031.webp",
+    "source_file": "8E54CF0A.webp",
+    "source_sha256": "509d397263129ea01fe57e6eb019e15d1c620c74847ffa1e2bfe8232f1b80375",
+    "artists": [
+      "Daria Khlebnikova"
+    ],
+    "printing": "AAZ031",
+    "crop_box": [
+      55,
+      107,
+      491,
+      439
+    ],
+    "size": 29436,
+    "artwork_sha256": "5628b59e79b1eacb39e98566818ca3b2cf9eeee7f051824717e3adca4e007a47"
+  },
+  {
+    "id": "429B4BA1",
+    "name": "Frostbite",
+    "page": "https://cards.fabtcg.com/card/frostbite/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/AJV029.webp",
+    "source_file": "429B4BA1.webp",
+    "source_sha256": "2af3506dafde707bc8a69adc7a4ffd221db676727af5049ce436b5eb2741bc1f",
+    "artists": [
+      "Tian Thongjomroon"
+    ],
+    "printing": "AJV029",
+    "crop_box": [
+      55,
+      107,
+      491,
+      439
+    ],
+    "size": 33804,
+    "artwork_sha256": "b564e77fec9a30617cb14779fd23af700c7d10176563c435a1cdf59c08a8d1f1"
+  },
+  {
+    "id": "A247F145",
+    "name": "Fury",
+    "page": "https://fabrary.net/cards/fury",
+    "origin": "fabrary",
+    "source_file": "fury.webp",
+    "source_sha256": "fdd3cdd274899b1dbeeb238692417d1e6b65ca095a23593fb490da0b294cf20f",
+    "artists": [
+      "Nathaniel Himawan"
+    ],
+    "printing": "MPB131-MV",
+    "language": "en",
+    "crop_box": [
+      39,
+      138,
+      564,
+      605
+    ],
+    "size": 42330,
+    "artwork_sha256": "4d1e4ca05847b4dbb88b9131026958a1bab64cbb1f46c6f5a5bde46440e7aa91",
+    "image": "https://content.fabrary.net/cards/MPB131-MV.webp"
+  },
+  {
+    "id": "EA9F8CA1",
+    "name": "Gate to i'Arathael",
+    "page": "https://cards.fabtcg.com/card/gate-to-iarathael/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/IAR222-MV.webp",
+    "source_file": "EA9F8CA1.webp",
+    "source_sha256": "033166406ded7b18b64cb145c07816af14b1a1e0a8c9c405f28c0f68d42fcf55",
+    "artists": [
+      "Carlos Cruchaga"
+    ],
+    "printing": "IAR222",
+    "crop_box": [
+      66,
+      145,
+      480,
+      446
+    ],
+    "size": 33582,
+    "artwork_sha256": "bd37d6f6f0084af974f31ac609c4d6e8d800042bdd37cb7e1f4e10b0838c5a31"
+  },
+  {
+    "id": "E8D6295E",
+    "name": "Gold",
+    "page": "https://cards.fabtcg.com/card/gold/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/AGB031.webp",
+    "source_file": "E8D6295E.webp",
+    "source_sha256": "353ded77b6e81eda842b872953209580cb850c7d8155c179f9ce05e04280ac5a",
+    "artists": [
+      "Stormy Elia Fanggidae"
+    ],
+    "printing": "AGB031",
+    "crop_box": [
+      55,
+      107,
+      491,
+      439
+    ],
+    "size": 48679,
+    "artwork_sha256": "0630f1853ba4f9395adbe29bda76e538d741b1eb2daf8bd39c4f407d2aa1589c"
+  },
+  {
+    "id": "E8D6295E",
+    "name": "Gold",
+    "page": "https://fabrary.net/cards/gold",
+    "origin": "fabrary",
+    "image": "https://content.fabrary.net/cards/BET030.webp",
+    "source_file": "BET030.webp",
+    "source_sha256": "ff9ab832ca69faef2aa48e7ace3e5d581982eac80eb851116a36d688e6be159d",
+    "artists": [
+      "Stormy Elia Fanggidae"
+    ],
+    "printing": "BET030",
+    "language": "en",
+    "variant": 1,
+    "crop_box": [
+      52,
+      110,
+      493,
+      428
+    ],
+    "size": 31019,
+    "artwork_sha256": "9fae4f8f5889157d967542862928e3e98d2b2a6d221255f9bb5e756463812c1e"
+  },
+  {
+    "id": "E8D6295E",
+    "name": "Gold",
+    "page": "https://fabrary.net/cards/gold",
+    "origin": "fabrary",
+    "image": "https://content.fabrary.net/cards/DYN243.webp",
+    "source_file": "DYN243.webp",
+    "source_sha256": "b9823465551455a98453f80852c3c0ae2f982cea8f84128881330946ce9a0444",
+    "artists": [
+      "Nikolay Moskvin"
+    ],
+    "printing": "DYN243",
+    "language": "en",
+    "variant": 2,
+    "crop_box": [
+      52,
+      110,
+      494,
+      428
+    ],
+    "size": 34077,
+    "artwork_sha256": "83f319b207e33c1408bd25a4db0576b703595859266b169fcbdf34a18a96cee1"
+  },
+  {
+    "id": "85D3719C",
+    "name": "Golden Cog",
+    "page": "https://cards.fabtcg.com/card/golden-cog/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SEA042.webp",
+    "source_file": "85D3719C.webp",
+    "source_sha256": "1142ef75204824f36a3a2ce0efecb34659ae426e6120e3f96112081307cd6082",
+    "artists": [
+      "Carlos Cruchaga"
+    ],
+    "printing": "SEA042",
+    "crop_box": [
+      55,
+      107,
+      491,
+      439
+    ],
+    "size": 55083,
+    "artwork_sha256": "c26d69300bd5c23f66e591e5790f2f2e748bce03615722ec76225a9faf56cc6e"
+  },
+  {
+    "id": "2CF0E764",
+    "name": "Goldfin Harpoon",
+    "page": "https://fabrary.net/cards/goldfin-harpoon",
+    "origin": "fabrary",
+    "source_file": "goldfin-harpoon.webp",
+    "source_sha256": "cfbf04884b488755e2aa686aa3010fbfd0992282ec2b783ab9714785dfcdd990",
+    "artists": [
+      "Bastien Jez"
+    ],
+    "printing": "SEA093-TP",
+    "language": "en",
+    "crop_box": [
+      42,
+      137,
+      552,
+      609
+    ],
+    "size": 60427,
+    "artwork_sha256": "c6932bc7b2494793dc1339465157b11924a100588bdd0eb2a198f3db5945c917",
+    "image": "https://content.fabrary.net/cards/SEA093-TP.webp"
+  },
+  {
+    "id": "A913B011",
+    "name": "Goldkiss Rum",
+    "page": "https://cards.fabtcg.com/card/goldkiss-rum/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SEA245.webp",
+    "source_file": "A913B011.webp",
+    "source_sha256": "943e333698fc84b3738eae27a907db9593630b2150bf3ce76ade7a431fe0529a",
+    "artists": [
+      "Mario Wibisono"
+    ],
+    "printing": "SEA245",
+    "crop_box": [
+      164,
+      107,
+      382,
+      259
+    ],
+    "size": 31217,
+    "artwork_sha256": "d5d6cc0fddaa36ba33483515da14b6b3781e70f344239ff7a03592133a693dd0"
+  },
+  {
+    "id": "AE02F0F5",
+    "name": "Graphene Chelicera",
+    "page": "https://cards.fabtcg.com/card/graphene-chelicera/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/HNT053.webp",
+    "source_file": "AE02F0F5.webp",
+    "source_sha256": "2ed7704bd9cebab159eafea8f9e286390f6bd73c8be988b4f662c53d198a1618",
+    "artists": [
+      "Nailsen Ivanderlie"
+    ],
+    "printing": "HNT053",
+    "crop_box": [
+      55,
+      107,
+      491,
+      439
+    ],
+    "size": 21364,
+    "artwork_sha256": "90f2b82632dbffccf197f9c58fdad6b8936741b3d4851f720aca6ab36dae2f6d"
+  },
+  {
+    "id": "AE02F0F5",
+    "name": "Graphene Chelicera",
+    "page": "https://fabrary.net/cards/graphene-chelicera",
+    "origin": "fabrary",
+    "image": "https://content.fabrary.net/cards/GEM009-CF.webp",
+    "source_file": "GEM009-CF.webp",
+    "source_sha256": "f88d43ee2d48837888563f609596a83946a80ce4b9bc5c5419986e342694cfab",
+    "artists": [
+      "Nailsen Ivanderlie"
+    ],
+    "printing": "GEM009",
+    "language": "en",
+    "variant": 1,
+    "crop_box": [
+      57,
+      122,
+      543,
+      471
+    ],
+    "size": 25000,
+    "artwork_sha256": "7a6df334f286dff844525bf1ea0fd6a1ad98a8f7a56e70d9452ce07b48badf63"
+  },
+  {
+    "id": "A36B8691",
+    "name": "Hyper Driver",
+    "page": "https://cards.fabtcg.com/card/hyper-driver/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/AMX028.webp",
+    "source_file": "A36B8691.webp",
+    "source_sha256": "cb86e7d4ef80469637d618d560b7059331afcd89fafebe7da1083e4b32e32fef",
+    "artists": [
+      "Alexander Mokhov"
+    ],
+    "printing": "AMX028",
+    "crop_box": [
+      55,
+      107,
+      491,
+      439
+    ],
+    "size": 38752,
+    "artwork_sha256": "3bb1e9b83cb50e4882a97877c035deb81ff1ef15f424529a33687affd087cfe4"
+  },
+  {
+    "id": "B484DABE",
+    "name": "Inertia",
+    "page": "https://cards.fabtcg.com/card/inertia/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/AAZ032.webp",
+    "source_file": "B484DABE.webp",
+    "source_sha256": "5dce3e5f0a634200773eb942529565bdfd2a9a6c05f833cb0fc20e2060d97d90",
+    "artists": [
+      "Othon Nikolaidis"
+    ],
+    "printing": "AAZ032",
+    "crop_box": [
+      55,
+      107,
+      491,
+      439
+    ],
+    "size": 38228,
+    "artwork_sha256": "d6a009ac7b3d2dbb108b7318f82185d7a7f1bc0fb40dc266d6b7617eeb4aef17"
+  },
+  {
+    "id": "B484DABE",
+    "name": "Inertia",
+    "page": "https://fabrary.net/cards/inertia",
+    "origin": "fabrary",
+    "image": "https://content.fabrary.net/cards/SLV036.webp",
+    "source_file": "SLV036.webp",
+    "source_sha256": "c3466ae143f9af433e3945ebcd21169ae5689b2c023660646ed7ff4f81d3de58",
+    "artists": [
+      "Othon Nikolaidis"
+    ],
+    "printing": "SLV036",
+    "language": "en",
+    "variant": 1,
+    "crop_box": [
+      57,
+      122,
+      543,
+      471
+    ],
+    "size": 30201,
+    "artwork_sha256": "3ecc14ed73c777f217d117cbe8782d6a05500a3602a49646611d611d22c960db"
+  },
+  {
+    "id": "F171F5D6",
+    "name": "Lightning Flow",
+    "page": "https://cards.fabtcg.com/card/lightning-flow/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/OMN203.webp",
+    "source_file": "F171F5D6.webp",
+    "source_sha256": "462a8e683071f505af7fd319b3ee856140f04e44379c4183f0cd5513b56c1b04",
+    "artists": [
+      "Alifka Hammam"
+    ],
+    "printing": "OMN203",
+    "crop_box": [
+      55,
+      107,
+      491,
+      656
+    ],
+    "size": 48779,
+    "artwork_sha256": "2213f473fc184a7a36f1f651e78ac7878b38d78a23f3586756d2433d13c00254"
+  },
+  {
+    "id": "F171F5D6",
+    "name": "Lightning Flow",
+    "page": "https://fabrary.net/cards/lightning-flow",
+    "origin": "fabrary",
+    "image": "https://content.fabrary.net/cards/FAB470-RFA.webp",
+    "source_file": "FAB470-RFA.webp",
+    "source_sha256": "d4af6ad28b5f6f047dce91a67690be207be7ec0eb5732015b546154dd8730ef0",
+    "artists": [
+      "Alifka Hammam"
+    ],
+    "printing": "FAB470",
+    "language": "en",
+    "variant": 1,
+    "crop_box": [
+      42,
+      126,
+      558,
+      486
+    ],
+    "size": 46338,
+    "artwork_sha256": "64359bd9e312f317ad11c15cbd461e70a0c582e86b773c0e636d47638f910466"
+  },
+  {
+    "id": "F171F5D6",
+    "name": "Lightning Flow",
+    "page": "https://fabrary.net/cards/lightning-flow",
+    "origin": "fabrary",
+    "image": "https://content.fabrary.net/cards/OMN203-MVA.webp",
+    "source_file": "OMN203-MVA.webp",
+    "source_sha256": "58fd1532314048a81ba355897a863686808c8cf6858e458f618e9edf74490c2e",
+    "artists": [
+      "Alifka Hammam"
+    ],
+    "printing": "OMN203",
+    "language": "en",
+    "variant": 2,
+    "crop_box": [
+      42,
+      126,
+      558,
+      486
+    ],
+    "size": 46113,
+    "artwork_sha256": "6bc8eb938b345e4f435018f39c3223acee8081d93e5e09f0675b48ecfdec9e87"
+  },
+  {
+    "id": "C94AFBC8",
+    "name": "Marked",
+    "page": "https://fabrary.net/cards/marked",
+    "origin": "fabrary",
+    "source_file": "marked.webp",
+    "source_sha256": "af310dd2a81024629778b7e5b6310b846e868ed267977ac8178e04c74b0a1ba4",
+    "artists": [
+      "Jessketchin"
+    ],
+    "printing": "AAC031",
+    "language": "en",
+    "crop_box": [
+      48,
+      194,
+      552,
+      662
+    ],
+    "size": 35549,
+    "artwork_sha256": "afa3767cf8a6ee4ce7141d0c9f9f452f39de8dc3ce1c310e246ca213ae42396a",
+    "image": "https://content.fabrary.net/cards/AAC031.webp"
+  },
+  {
+    "id": "B7A19EC6",
+    "name": "Might",
+    "page": "https://cards.fabtcg.com/card/might/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/AKO028.webp",
+    "source_file": "B7A19EC6.webp",
+    "source_sha256": "73469c7e5b834d1ff658163d35d46b5d308126310fcf8562e3cffe0627444a47",
+    "artists": [
+      "Henrique Lindner"
+    ],
+    "printing": "AKO028",
+    "crop_box": [
+      55,
+      107,
+      491,
+      439
+    ],
+    "size": 37801,
+    "artwork_sha256": "3129cea659f533151145331e35d0db283a9a59faa7c9d968aa2f63a1bd072e5c"
+  },
+  {
+    "id": "B7A19EC6",
+    "name": "Might",
+    "page": "https://fabrary.net/cards/might",
+    "origin": "fabrary",
+    "image": "https://content.fabrary.net/cards/TER028.webp",
+    "source_file": "TER028.webp",
+    "source_sha256": "2e78afadee56135b81840db9e9d00dfca8ecb34bc377d3c56294e2b8ef1f783b",
+    "artists": [
+      "Henrique Lindner"
+    ],
+    "printing": "TER028",
+    "language": "en",
+    "variant": 1,
+    "crop_box": [
+      57,
+      122,
+      543,
+      471
+    ],
+    "size": 45857,
+    "artwork_sha256": "7dcf59ea115f96d34e419f4be414dff44a99a6af5cce6ba1fe6882ef76a70c6b"
+  },
+  {
+    "id": "E96B9BAB",
+    "name": "Nasreth, the Soul Harrower",
+    "page": "https://cards.fabtcg.com/card/nasreth-the-soul-harrower/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/DTD193.webp",
+    "source_file": "E96B9BAB.webp",
+    "source_sha256": "87045d75c6c687bfdda1b334342f38a25a2771977be118288161b60ba55255ce",
+    "artists": [
+      "Isuardi Therianto"
+    ],
+    "printing": "DTD193",
+    "crop_box": [
+      55,
+      107,
+      491,
+      438
+    ],
+    "size": 58473,
+    "artwork_sha256": "4286518dd08b4c5101b43f88c4e6b3d61ff9abd7b8be158bb407d3402aaf0ec3"
+  },
+  {
+    "id": "6D46D14A",
+    "name": "Ponder",
+    "page": "https://cards.fabtcg.com/card/ponder/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/AZS031.webp",
+    "source_file": "6D46D14A.webp",
+    "source_sha256": "464bd6fed19b9d0663f7ea4934d89e881dae642117ce25ff75d77ce11e302457",
+    "artists": [
+      "Tomi Ong"
+    ],
+    "printing": "AZS031",
+    "crop_box": [
+      55,
+      107,
+      491,
+      439
+    ],
+    "size": 36889,
+    "artwork_sha256": "45623922faed5c6f2ecd743a0e6d29797534ea9503981848f54997d89ab0a426"
+  },
+  {
+    "id": "6D46D14A",
+    "name": "Ponder",
+    "page": "https://fabrary.net/cards/ponder",
+    "origin": "fabrary",
+    "image": "https://content.fabrary.net/cards/DYN244.webp",
+    "source_file": "DYN244.webp",
+    "source_sha256": "ce94090afb5d919e9bdc311d1a0cfb25c23e6bddbfd8f46117150f61db0852c1",
+    "artists": [
+      "Henrique Lindner"
+    ],
+    "printing": "DYN244",
+    "language": "en",
+    "variant": 1,
+    "crop_box": [
+      52,
+      110,
+      494,
+      428
+    ],
+    "size": 28701,
+    "artwork_sha256": "1a2fa264d90a2e10d3994cf9e117b3c76944f731f3ba37af24a1f3d66ed6357e"
+  },
+  {
+    "id": "3CF196E2",
+    "name": "Quicken",
+    "page": "https://cards.fabtcg.com/card/quicken/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/1HP427.webp",
+    "source_file": "3CF196E2.webp",
+    "source_sha256": "f33cd6645af42479c41479d5a3be4525ee0ac99b8ae79b6cebadd7947f12a51a",
+    "artists": [
+      "King Fung Ng"
+    ],
+    "printing": "1HP427",
+    "crop_box": [
+      55,
+      107,
+      491,
+      438
+    ],
+    "size": 29981,
+    "artwork_sha256": "16755063fe058b3bb1ba462d4ae07fa5089795c4f208de631100745d91c333ec"
+  },
+  {
+    "id": "3CF196E2",
+    "name": "Quicken",
+    "page": "https://fabrary.net/cards/quicken",
+    "origin": "fabrary",
+    "image": "https://content.fabrary.net/cards/EVO250.webp",
+    "source_file": "EVO250.webp",
+    "source_sha256": "cd5e52d477ad34b04ff9a85914e07e3814aff4fc4a9aad1d5bf0c82decab6d57",
+    "artists": [
+      "Tomasz Jedruszek"
+    ],
+    "printing": "EVO250",
+    "language": "en",
+    "variant": 1,
+    "crop_box": [
+      52,
+      110,
+      494,
+      428
+    ],
+    "size": 53889,
+    "artwork_sha256": "09d842b92770e2cc58136be88e4119a01012f3fa57e0981dfb2710a99533e996"
+  },
+  {
+    "id": "5E7CD24B",
+    "name": "Runechant",
+    "page": "https://cards.fabtcg.com/card/runechant/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/1HP300.webp",
+    "source_file": "5E7CD24B.webp",
+    "source_sha256": "e7bbc326dd82b1853ba7550013ae70cf45bd7f5f93b666cd735f3dcc5a0e1e53",
+    "artists": [
+      "Daniel Jiménez"
+    ],
+    "printing": "1HP300",
+    "crop_box": [
+      55,
+      107,
+      491,
+      438
+    ],
+    "size": 48704,
+    "artwork_sha256": "389ebaa2ecbf76a6f9296ae498e6d1878e4376f15f88299ad0b3fb7525897b81"
+  },
+  {
+    "id": "5E7CD24B",
+    "name": "Runechant",
+    "page": "https://fabrary.net/cards/runechant",
+    "origin": "fabrary",
+    "image": "https://content.fabrary.net/cards/FLR028.webp",
+    "source_file": "FLR028.webp",
+    "source_sha256": "749c15f251cce5f4f9ce1c4b98b5f56d7e2410103fa548d703081fe5f83713ad",
+    "artists": [
+      "Jessketchin"
+    ],
+    "printing": "FLR028",
+    "language": "en",
+    "variant": 1,
+    "crop_box": [
+      57,
+      122,
+      543,
+      471
+    ],
+    "size": 59466,
+    "artwork_sha256": "69549f4d4ab64e013ec4f80cfba5f0590e2389038af04e7fcf7fe79b85056c39"
+  },
+  {
+    "id": "5E7CD24B",
+    "name": "Runechant",
+    "page": "https://fabrary.net/cards/runechant",
+    "origin": "fabrary",
+    "image": "https://content.fabrary.net/cards/ROS162-B.webp",
+    "source_file": "ROS162-B.webp",
+    "source_sha256": "8bbb80863007d4019c042f6648912103fbf674ac3b8a69e51f181437365ac53e",
+    "artists": [
+      "Jessketchin"
+    ],
+    "printing": "ROS162",
+    "language": "en",
+    "variant": 2,
+    "crop_box": [
+      57,
+      122,
+      543,
+      471
+    ],
+    "size": 54858,
+    "artwork_sha256": "e7599706ab6a4138039a91d0ed2556b0fe9beacbdc8c35c1647b1c98311fb0fb"
+  },
+  {
+    "id": "19CF5485",
+    "name": "Seismic Surge",
+    "page": "https://cards.fabtcg.com/card/seismic-surge/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/1HP085.webp",
+    "source_file": "19CF5485.webp",
+    "source_sha256": "b35e45e2c16a1f19ca91dc44373754c7d97557df6d15eaba83f9f8ba3d73c0ab",
+    "artists": [
+      "Anastasiya Grintsova"
+    ],
+    "printing": "1HP085",
+    "crop_box": [
+      55,
+      107,
+      491,
+      438
+    ],
+    "size": 36381,
+    "artwork_sha256": "0d52a0aec139c43b2097207c91e1922642c6ff65b19e9f462d3d1b2527e57465"
+  },
+  {
+    "id": "19CF5485",
+    "name": "Seismic Surge",
+    "page": "https://fabrary.net/cards/seismic-surge",
+    "origin": "fabrary",
+    "image": "https://content.fabrary.net/cards/MPG112-A.webp",
+    "source_file": "MPG112-A.webp",
+    "source_sha256": "b6865fbc0fc060cba09db4dc9b51b4ef07d9c3b714614141cf90ff3c21132697",
+    "artists": [
+      "Asur Misoa"
+    ],
+    "printing": "MPG112",
+    "language": "en",
+    "variant": 1,
+    "crop_box": [
+      42,
+      126,
+      558,
+      486
+    ],
+    "size": 61625,
+    "artwork_sha256": "ee8ec113825b944df339ad35b0bd83cda5347fc42cdd2ddeece985ecb42c0408"
+  },
+  {
+    "id": "19CF5485",
+    "name": "Seismic Surge",
+    "page": "https://fabrary.net/cards/seismic-surge",
+    "origin": "fabrary",
+    "image": "https://content.fabrary.net/cards/MPG112-B.webp",
+    "source_file": "MPG112-B.webp",
+    "source_sha256": "b36f069a3b99d305b2038e4b6dc23b8d429044aa5cdc7a245f91d346fe4b1f6a",
+    "artists": [
+      "Asur Misoa"
+    ],
+    "printing": "MPG112",
+    "language": "en",
+    "variant": 2,
+    "crop_box": [
+      42,
+      126,
+      558,
+      486
+    ],
+    "size": 43856,
+    "artwork_sha256": "12f7cdad5b29bb93ed28f978c00d36f8df9292f609935cacd489c3ac1d2bd0e0"
+  },
+  {
+    "id": "19CF5485",
+    "name": "Seismic Surge",
+    "page": "https://fabrary.net/cards/seismic-surge",
+    "origin": "fabrary",
+    "image": "https://content.fabrary.net/cards/MPG112-C.webp",
+    "source_file": "MPG112-C.webp",
+    "source_sha256": "8f9167e3479f70b84fde81b16a18cbeae661c49bff2e0c05e4c4256cea3998f7",
+    "artists": [
+      "Asur Misoa"
+    ],
+    "printing": "MPG112",
+    "language": "en",
+    "variant": 3,
+    "crop_box": [
+      42,
+      126,
+      558,
+      486
+    ],
+    "size": 39849,
+    "artwork_sha256": "6e8d37c7347e0cecccd1e3147e4e6550ab8c19fd22b77247b063bb49f2ddbbe4"
+  },
+  {
+    "id": "FB3F83BD",
+    "name": "Sigil of Fate",
+    "page": "https://cards.fabtcg.com/card/sigil-of-fate/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/PEN120.webp",
+    "source_file": "FB3F83BD.webp",
+    "source_sha256": "71735e942a8e630b28fd94ebe1a4a5b2bbe17ffbb47ef0bf3fc1cbf70597fa99",
+    "artists": [
+      "Thomas Ressuge"
+    ],
+    "printing": "PEN120",
+    "crop_box": [
+      55,
+      107,
+      491,
+      439
+    ],
+    "size": 53429,
+    "artwork_sha256": "f9f3e4524806b4d7930d50586d19eb9229be60151a7e18e9710e1a0c58017e41"
+  },
+  {
+    "id": "FB3F83BD",
+    "name": "Sigil of Fate",
+    "page": "https://fabrary.net/cards/sigil-of-fate",
+    "origin": "fabrary",
+    "image": "https://content.fabrary.net/cards/FAB402-CF.webp",
+    "source_file": "FAB402-CF.webp",
+    "source_sha256": "a5438fdcf62848efea1ed0d02c5a6354d04c2b7ea880c8bdaa1255a33f63dd84",
+    "artists": [
+      "Thomas Ressuge"
+    ],
+    "printing": "FAB402",
+    "language": "en",
+    "variant": 1,
+    "crop_box": [
+      42,
+      126,
+      558,
+      486
+    ],
+    "size": 41284,
+    "artwork_sha256": "18b9bbd4fff76a277d658a7451b9fb65b5e889561426b81f5545fee18b8cd211"
+  },
+  {
+    "id": "098F0AC9",
+    "name": "Silver",
+    "page": "https://cards.fabtcg.com/card/silver/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/ARK027.webp",
+    "source_file": "098F0AC9.webp",
+    "source_sha256": "1213cc27144d52c88c77be222ec94e2f0be997dd048ff2f3c0ee7635f93b0d69",
+    "artists": [
+      "Anastasiya Grintsova"
+    ],
+    "printing": "ARK027",
+    "crop_box": [
+      55,
+      107,
+      491,
+      439
+    ],
+    "size": 34170,
+    "artwork_sha256": "7c2beed7ee24bfa537d96233ca5610620eab456b0396f9573eb2c0f3e8c9401c"
+  },
+  {
+    "id": "098F0AC9",
+    "name": "Silver",
+    "page": "https://fabrary.net/cards/silver",
+    "origin": "fabrary",
+    "image": "https://content.fabrary.net/cards/AMO033.webp",
+    "source_file": "AMO033.webp",
+    "source_sha256": "3d7e62ee2ca07f23e56a0d02b68643642c3ca1f051c64b8ba13bdefc2a9d7f9f",
+    "artists": [
+      "Milivoj Ćeran"
+    ],
+    "printing": "AMO033",
+    "language": "en",
+    "variant": 1,
+    "crop_box": [
+      57,
+      122,
+      543,
+      471
+    ],
+    "size": 38062,
+    "artwork_sha256": "600f667fcf0dfcccd6001cb6a033d4e2ac31f4865e369cd73bf0a8e4f9388be6"
+  },
+  {
+    "id": "06E7E520",
+    "name": "Slither",
+    "page": "https://fabrary.net/cards/slither",
+    "origin": "fabrary",
+    "source_file": "slither.webp",
+    "source_sha256": "896397d2db1692529f63ace8c1f271e378e5d089786bc2b9917baabf39849ce2",
+    "artists": [
+      "Mario Wibisono"
+    ],
+    "printing": "FAB242-CF",
+    "language": "en",
+    "crop_box": [
+      72,
+      113,
+      516,
+      484
+    ],
+    "size": 62054,
+    "artwork_sha256": "ee19bf3d51769aeb62712b572a29987eac5ae977d5f5fd7d18dc3c87a0b648a4",
+    "image": "https://content.fabrary.net/cards/FAB242-CF.webp"
+  },
+  {
+    "id": "53CE33D7",
+    "name": "Soul Shackle",
+    "page": "https://cards.fabtcg.com/card/soul-shackle/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/CHN030.webp",
+    "source_file": "53CE33D7.webp",
+    "source_sha256": "6a1fff6e0444eee43dcc311f5962094a99feccd36603f9f2a04fc6d953106934",
+    "artists": [
+      "Isuardi Therianto"
+    ],
+    "printing": "CHN030",
+    "crop_box": [
+      55,
+      107,
+      491,
+      438
+    ],
+    "size": 51063,
+    "artwork_sha256": "d19907d841771543be0e5522fb9c8e4024f940f3cfa74d2ab8c276d0062cee3f"
+  },
+  {
+    "id": "582B8618",
+    "name": "Spectral Shield",
+    "page": "https://cards.fabtcg.com/card/spectral-shield/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/APR028.webp",
+    "source_file": "582B8618.webp",
+    "source_sha256": "0a1b3e4cd48eb0b394ff0a013d16fc3db1261211c86b597ec071a553b31a5f76",
+    "artists": [
+      "Alexandra Malygina"
+    ],
+    "printing": "APR028",
+    "crop_box": [
+      55,
+      107,
+      491,
+      439
+    ],
+    "size": 37922,
+    "artwork_sha256": "16e8e5829dbb7c51c5f1cee63c18418969ab41e1809bdd7534150b1ea44f4b42"
+  },
+  {
+    "id": "582B8618",
+    "name": "Spectral Shield",
+    "page": "https://fabrary.net/cards/spectral-shield",
+    "origin": "fabrary",
+    "image": "https://content.fabrary.net/cards/ENG029.webp",
+    "source_file": "ENG029.webp",
+    "source_sha256": "632e365382767f5b74f725ddb8283ba88103057a98769a99307f045f515964d5",
+    "artists": [
+      "Asur Misoa"
+    ],
+    "printing": "ENG029",
+    "language": "en",
+    "variant": 1,
+    "crop_box": [
+      141,
+      301,
+      1347,
+      1168
+    ],
+    "size": 60818,
+    "artwork_sha256": "f754f2c50994f935c70ea1405bddb7d3fac1c41725985d8837a532a3eca29484"
+  },
+  {
+    "id": "582B8618",
+    "name": "Spectral Shield",
+    "page": "https://fabrary.net/cards/spectral-shield",
+    "origin": "fabrary",
+    "image": "https://content.fabrary.net/cards/MST158-A.webp",
+    "source_file": "MST158-A.webp",
+    "source_sha256": "b21482b1260019eeca160f586a611b0265a896b88192e0853558079593c333c4",
+    "artists": [
+      "Asur Misoa"
+    ],
+    "printing": "MST158",
+    "language": "en",
+    "variant": 2,
+    "crop_box": [
+      52,
+      110,
+      493,
+      428
+    ],
+    "size": 50049,
+    "artwork_sha256": "9849a73238a72c0ab89c18803201e092c8f8ced3f21c111f088e67d6f340c5e7"
+  },
+  {
+    "id": "582B8618",
+    "name": "Spectral Shield",
+    "page": "https://fabrary.net/cards/spectral-shield",
+    "origin": "fabrary",
+    "image": "https://content.fabrary.net/cards/MST158-B.webp",
+    "source_file": "MST158-B.webp",
+    "source_sha256": "c9755ac2196909ceff0baa3a513227f0fe860c9e1d48a6bb95a9d1379315758b",
+    "artists": [
+      "Asur Misoa"
+    ],
+    "printing": "MST158",
+    "language": "en",
+    "variant": 3,
+    "crop_box": [
+      52,
+      110,
+      493,
+      428
+    ],
+    "size": 41930,
+    "artwork_sha256": "313b265c2047df8948bcc078f479a5cb4ab84b8c61c63d8c8f8ab3018eb17349"
+  },
+  {
+    "id": "7204B55E",
+    "name": "Spellbane Aegis",
+    "page": "https://cards.fabtcg.com/card/spellbane-aegis/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/DTD235.webp",
+    "source_file": "7204B55E.webp",
+    "source_sha256": "f8c3652d4929292d17dbb18e92bac94dc87a7a3cffc8e3d91a6d35bf974aea4a",
+    "artists": [
+      "Federico Musetti"
+    ],
+    "printing": "DTD235",
+    "crop_box": [
+      55,
+      107,
+      491,
+      438
+    ],
+    "size": 55759,
+    "artwork_sha256": "54ec179cb284c537e3ce7789fb3891fb59d8f4be19cb8e62db15487c77bcd5f9"
+  },
+  {
+    "id": "BDC7ED30",
+    "name": "Toughness",
+    "page": "https://cards.fabtcg.com/card/toughness/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/APS032.webp",
+    "source_file": "BDC7ED30.webp",
+    "source_sha256": "841eb88491e35deebfdfcea8d1b6b153a558bfacf614a5c2ce5bb68a77194aa1",
+    "artists": [
+      "Henrique Lindner"
+    ],
+    "printing": "APS032",
+    "crop_box": [
+      55,
+      107,
+      491,
+      439
+    ],
+    "size": 41284,
+    "artwork_sha256": "c15a52dd89e90ec4b86f332003f9c1a5db8384eb6ab285b4908813a70427e7cd"
+  },
+  {
+    "id": "B7C067FC",
+    "name": "Ursur, the Soul Reaper",
+    "page": "https://cards.fabtcg.com/card/ursur-the-soul-reaper/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/MON220.webp",
+    "source_file": "B7C067FC.webp",
+    "source_sha256": "e5dda64989c0372b09636d2173dcafbec14646e08df8bf1343665038ba198366",
+    "artists": [
+      "Federico Musetti"
+    ],
+    "printing": "MON220",
+    "crop_box": [
+      55,
+      107,
+      491,
+      438
+    ],
+    "size": 43705,
+    "artwork_sha256": "ad869bb8212741482d86d09417afdae1a49c93919e99fc70edcf59987bdb900e"
+  },
+  {
+    "id": "2D604429",
+    "name": "Vigor",
+    "page": "https://cards.fabtcg.com/card/vigor/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/BET029.webp",
+    "source_file": "2D604429.webp",
+    "source_sha256": "81e2b627934bdeba6fb9bad3512f414e6bfadcff1d70bef324cabd3ff2b31447",
+    "artists": [
+      "Rio Sabda"
+    ],
+    "printing": "BET029",
+    "crop_box": [
+      55,
+      107,
+      491,
+      439
+    ],
+    "size": 38560,
+    "artwork_sha256": "1035b26419cee3a965b0fd00ba79363a1f486507dfbf8e2928ad0c18ae68fe66"
+  },
+  {
+    "id": "2D604429",
+    "name": "Vigor",
+    "page": "https://fabrary.net/cards/vigor",
+    "origin": "fabrary",
+    "image": "https://content.fabrary.net/cards/TCC107.webp",
+    "source_file": "TCC107.webp",
+    "source_sha256": "4a2e6c8417f82473e5db2e4f441b198bd153b103426df350136326ab9c8cc4ad",
+    "artists": [
+      "Rio Sabda"
+    ],
+    "printing": "TCC107",
+    "language": "en",
+    "variant": 1,
+    "crop_box": [
+      52,
+      110,
+      494,
+      428
+    ],
+    "size": 47604,
+    "artwork_sha256": "5e74c85a5733917227dc0cde1605391a3be20e37048e1c04f76f4c279df1f710"
+  },
+  {
+    "id": "B751E3D7",
+    "name": "Zen State",
+    "page": "https://cards.fabtcg.com/card/zen-state/",
+    "image": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/1HP137.webp",
+    "source_file": "B751E3D7.webp",
+    "source_sha256": "ebeda562beec02ac578106ab00cf53e4bf563707e6f74b150dd032c4ca3e19ef",
+    "artists": [
+      "Jessada Sutthi"
+    ],
+    "printing": "1HP137",
+    "crop_box": [
+      55,
+      107,
+      491,
+      438
+    ],
+    "size": 44109,
+    "artwork_sha256": "dd3ed9a92e2211baa9783769b975afeb5daa623298cea86f2c3610f8ffefb31b"
+  }
+]

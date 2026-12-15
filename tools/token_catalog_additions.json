@@ -1,0 +1,62 @@
+[
+  {
+    "unique_id": "fabrary:autumns-curse",
+    "name": "Autumn's Curse",
+    "types": ["Token"],
+    "type_text": "Ninja Token - Aura",
+    "power": "",
+    "defense": "",
+    "health": "",
+    "functional_text": "Whenever an attack with Vengeance in its name hits you, lose 1{h}."
+  },
+  {
+    "unique_id": "cardvault:blasmophet-the-insatiable-hunger",
+    "name": "Blasmophet, the Insatiable Hunger",
+    "types": ["Token"],
+    "type_text": "Shadow Token - Demon Ally",
+    "power": "6",
+    "defense": "",
+    "health": "6",
+    "functional_text": "**Unique**\n\nOnce per turn, you may play an action card with blood debt from your banished zone.\n\nAt the beginning of each end phase, you may banish a card from your hand. Then if you haven't banished a card with blood debt this turn, destroy this."
+  },
+  {
+    "unique_id": "cardvault:corrupted-corpse",
+    "name": "Corrupted Corpse",
+    "types": ["Action"],
+    "type_text": "Shadow Necromancer Action - Zombie Ally",
+    "power": "3",
+    "defense": "",
+    "health": "3",
+    "functional_text": "**Incarnate**\n\nThis card's attacks get **go again**.\n\n**Blood Debt**"
+  },
+  {
+    "unique_id": "cardvault:exertion",
+    "name": "Exertion",
+    "types": ["Token"],
+    "type_text": "Generic Token - Disease Aura",
+    "power": "",
+    "defense": "",
+    "health": "",
+    "functional_text": "Whenever you play a card from hand, lose 1{h}.\n\nAt the beginning of your end phase, destroy this."
+  },
+  {
+    "unique_id": "cardvault:fury",
+    "name": "Fury",
+    "types": ["Token"],
+    "type_text": "Brute Token - Aura",
+    "power": "",
+    "defense": "",
+    "health": "",
+    "functional_text": "At the start of your turn, destroy this and you've beaten chest this turn."
+  },
+  {
+    "unique_id": "fabrary:marked",
+    "name": "Marked",
+    "types": ["Token"],
+    "type_text": "Token",
+    "power": "",
+    "defense": "",
+    "health": "",
+    "functional_text": "You are **marked** until an opponent hits you."
+  }
+]
